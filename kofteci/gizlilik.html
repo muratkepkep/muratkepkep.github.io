@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Köfteci Gizlilik</title>
+<meta name="description" content="Köfteci: 81 İl gizlilik politikası ve KVKK aydınlatma metni.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="mk.png" alt="MK Software" width="44" height="44" style="border-radius:12px"><b>Köfteci: 81 İl</b>
+    <nav><a href="index.html">Oyun</a><a href="index.html#destek">Destek</a></nav>
+  </header>
+  <h1>Gizlilik Politikası ve <span>KVKK Aydınlatma Metni</span></h1>
+  <p class="muted">Son güncelleme: 4 Aralık 2026</p>
+
+  <h2>1. Veri sorumlusu</h2>
+  <p>Köfteci: 81 İl, <b>MK Software</b> (Murat KEPKEP) tarafından geliştirilen bir mobil oyundur. 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında veri sorumlusu Murat KEPKEP'tir. İletişim: <a href="mailto:destek.kofteci@gmail.com">destek.kofteci@gmail.com</a> ya da oyunda <b>Tabela &gt; Ayarlar &gt; Görüş bildir</b>.</p>
+
+  <h2>2. Hangi verileri, neden işliyoruz?</h2>
+  <div class="card">
+  <table>
+    <tr><th>Veri</th><th>Amaç</th><th>Hukuki sebep (KVKK md. 5)</th></tr>
+    <tr><td>Anonim oyuncu kimliği (e-posta, ad, telefon <b>istenmez</b>)</td><td>Lig, lonca, usta pazarı, Etçiler Derneği ve icra ihalelerini çalıştırmak</td><td>Sözleşmenin ifası (5/2-c)</td></tr>
+    <tr><td>Şirket adın, şubelerinin il ve semti, oyun içi servetin, puanların</td><td>Sıralama, servet sıralaması, oyuncu haritası ve diğer oyunculara görünen oyun pazarı</td><td>Sözleşmenin ifası (5/2-c)</td></tr>
+    <tr><td>Şube alım teklifleri (teklif veren ve alan şirket adı, şube, teklif oranı, yanıt)</td><td>Oyuncular arasında şube alım satımını yürütmek</td><td>Sözleşmenin ifası (5/2-c)</td></tr>
+    <tr><td>Sohbet mesajların ve şikâyetler</td><td>Sohbet hizmeti; kötüye kullanımı önlemek</td><td>Sözleşmenin ifası (5/2-c), meşru menfaat (5/2-f)</td></tr>
+    <tr><td>Geri bildirim metnin, puanın, uygulama sürümü</td><td>Oyunu geliştirmek, hataları düzeltmek</td><td>Meşru menfaat (5/2-f)</td></tr>
+    <tr><td>Çökme kayıtları (hata metni, sürüm, oyun günü)</td><td>Hataları bulup düzeltmek</td><td>Meşru menfaat (5/2-f)</td></tr>
+    <tr><td>Oyun kaydının bulut kopyası (oyun durumu; kişisel bilgi içermez) ve kurtarma kodunun özeti</td><td>Uygulama silinir ya da telefon değişirse oyununu kurtarma koduyla geri yükleyebilmen</td><td>Sözleşmenin ifası (5/2-c)</td></tr>
+    <tr><td>Reklam kimliği (IDFA), cihaz ve yaklaşık konum (IP) bilgisi</td><td>Ödüllü reklam göstermek; izin verirsen ilgine uygun reklam</td><td>Kişiselleştirilmiş reklam için <b>açık rıza</b> (iOS izleme izni). İzin vermezsen kişiselleştirilmemiş reklam gösterilir.</td></tr>
+  </table>
+  </div>
+  <p>Oyun kaydın (ilerlemen) telefonunda tutulur; internete bağlıyken 5 dakikada bir kopyası sunucuya da yazılır. Kurtarma kodu sunucuda düz metin olarak değil, geri çevrilemeyen özeti (SHA-256) olarak saklanır; kodu bilen herkes oyununu geri yükleyebileceği için kodu kimseyle paylaşma. Kodla geri yükleme yapılınca eski cihazdaki hesap kapanır. Konumunu, rehberini, fotoğraflarını ve mikrofonunu kullanmayız. Şubelerin haritada yalnız oyundaki il ve semtiyle görünür; gerçek konumunla bir ilgisi yoktur.</p>
+  <p>Oyun, ödüllü reklamlardan internet bağlantısını keserek kaçınılmasın diye bağlantını kontrol eder: bağlantı kesilirse oyun 10 dakika daha sürer, sonra bağlantı gelene kadar duraklar. Bu kontrol için oyun kendi sunucumuza, o yanıt vermezse Apple'ın bağlantı sınama adresine istek gönderir. Bu sırada kişisel veri gönderilmez; isteği alan sunucu yalnız IP adresini görür. Oyun açılışta App Store'un herkese açık sorgusundan yayındaki son sürümü öğrenir ve yeni sürüm varsa güncellemeyi hatırlatır.</p>
+
+  <h2>3. Verilerin aktarıldığı yerler</h2>
+  <ul>
+    <li><b>Supabase</b> (veritabanı ve kimlik hizmeti): sunucular Almanya, Frankfurt'ta (AB). Oyunun çevrimiçi verileri burada tutulur.</li>
+    <li><b>Google AdMob</b> (Google LLC, ABD): yalnız reklam göstermek için reklam kimliği ve cihaz bilgisi.</li>
+    <li><b>Apple</b> (App Store, TestFlight): uygulamanın dağıtımı, güncel sürüm sorgusu ve bağlantı kontrolü (yalnız IP adresi).</li>
+  </ul>
+  <p>Yurt dışına aktarımlar KVKK md. 9'daki usule uygun yapılır.</p>
+
+  <h2>4. Saklama süreleri</h2>
+  <ul>
+    <li>Hesap, oyun verileri (bulut kaydı ve şube teklifleri dahil) ve sohbet mesajları: hesabın silinene kadar.</li>
+    <li>Sunucu yedekleri: veri kaybına karşı günlük alınır, 30 gün saklanıp silinir.</li>
+    <li>Çökme kayıtları: 90 gün, sonra otomatik silinir.</li>
+    <li>Geri bildirimler: 1 yıl, sonra otomatik silinir.</li>
+  </ul>
+
+  <h2>5. Hakların (KVKK md. 11)</h2>
+  <p>Verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ve silinmesini isteme, itiraz etme ve zararın giderilmesini isteme haklarına sahipsin.</p>
+  <div class="card"><b>Verilerini kendin silebilirsin:</b> oyunda <b>Tabela &gt; Ayarlar &gt; Hesabımı ve verilerimi sil</b>. Hesabın, mesajların, lonca üyeliğin, ligteki şirketin, şube tekliflerin, bulut kaydın ve telefondaki kaydın kalıcı olarak silinir.</div>
+  <p>Diğer başvurular için <a href="mailto:destek.kofteci@gmail.com">destek.kofteci@gmail.com</a> adresine yazabilir ya da oyundaki <b>Görüş bildir</b> bölümünü kullanabilirsin. Başvurular en geç 30 gün içinde ücretsiz yanıtlanır.</p>
+
+  <h2>6. Çocuklar</h2>
+  <p>Oyun 12 yaş ve üstü içindir. Sohbette küfür filtresi, şikâyet ve engelleme vardır.</p>
+
+  <h2>7. Reklam izni</h2>
+  <p>Oyunda ödüllü reklamlar (izlemeyi sen seçersin) ve kurallı geçiş reklamları gösterilir: geçiş reklamı yalnız ekran değiştirirken, en fazla 10 dakikada bir çıkar (oyunun ilk gününde 15 dakikada bir). iOS ilk açılışta "izleme" izni sorar. İzin vermesen de oyun ve reklamlar çalışır. İzni istediğin zaman iPhone'da <b>Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme</b> bölümünden değiştirebilirsin.</p>
+
+  <h2>8. Değişiklikler</h2>
+  <p>Bu metin değişirse güncel hâli bu sayfada yayımlanır.</p>
+
+  <span class="sig"><b>MK Software</b> · © 2026</span>
+</main>
+</body>
+</html>
